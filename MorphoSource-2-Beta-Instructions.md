@@ -33,6 +33,12 @@ This is a Project Edit page. It displays a list of media in the project, with ta
 
 In the members tab of the Project, you can control what other users have access to this project and the user role access level they have to access the project. Please read the user role descriptions to see how they function. 
 
+![MorphoSource 2 Project Members Page](https://github.com/MorphoSource/community/blob/master/wiki_images/project_members.png)
+
 # Submitting New Media (and Objects)
 
-To start the media submission workflow, either select "New Submission" from the Dashboard Works page or the "Create New Media In Project" from the Project Edit Page. Below is the first step of the media submission process. This workflow will take you step-by-step through the process of uploading media and providing specimen/cultural heritage object information. 
+To start the media submission workflow, either select "New Submission" from the Dashboard Works page or the "Create New Media In Project" from the Project Edit Page. Below is the first step of the media submission process. This workflow will take you step-by-step through the process of uploading media and providing specimen/cultural heritage object information. Once you have submitted your media and have been taken to the new media show page, you may note that the media 3D preview and the automatically-characterized file object metadata are not yet present. In most cases, this is because characterizing and processing your uploaded media files will take a few minutes. If you refresh the page after a little while, these should appear. If they do not, send Julie the link to the media and she will forward it on to the team for bug-fixing.
+
+![MorphoSource 2 Media Submission Page](https://github.com/MorphoSource/community/blob/master/wiki_images/submission.png)
+
+Thank you again for volunteering to be a beta user for MorphoSource 2! Your feedback will be critical in helping us improve the platform! 
